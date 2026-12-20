@@ -34,7 +34,7 @@
   "scripts": {
     "build": "npx bitmake build --config tools/bitmake.test.mjs"
   },
-  "devDependencies": {
+  "dependencies": {
     "bitmake": "^1.2.0"
   }
 }
