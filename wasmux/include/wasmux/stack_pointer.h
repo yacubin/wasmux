@@ -15,8 +15,12 @@ static inline void* __get_stack_pointer()
       "local.set %0" : "=r" (stack));
 #elif __x86_64__
   asm("mov %%rsp, %0" : "=r" (stack));
-#else
+#elif defined(__aarch64__)
+  asm("mov %0, sp" : "=r" (stack));
+#elif defined(__i386__)
   asm("mov %%esp, %0" : "=r" (stack));
+#else
+# error "__get_stack_pointer: unsupported architecture"
 #endif
   return stack;
 }

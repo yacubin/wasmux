@@ -5,7 +5,6 @@
  */
 
 #include <stdarg.h>
-#include <errno.h>
 #include <wasmux/export.h>
 #include <wasmux/syscalls.h>
 
@@ -17,7 +16,7 @@ __EXPORT int __ioctl(int fd, int request, ...)
   void* arg = va_arg(args, void*);
   va_end(args);
 
-  long ret = __DO_SYSCALL(ioctl, fd, request, args);
+  long ret = __DO_SYSCALL(ioctl, fd, request, arg);
   if (ret < 0) {
     __set_local_errno(-((int)ret));
     return -1;

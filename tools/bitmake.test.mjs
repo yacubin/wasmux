@@ -12,8 +12,9 @@ export default {
     destDir: "${binaryRoot}/sysroot",
   },
   "bundle:output": {
-    action: "cmake",
     sourceDir: "${sourceRoot}",
+    depends: [ "bundle:libnetq" ],
+    action: "cmake",
     generator: "Unix Makefiles",
     cacheVariables: {
       CMAKE_INSTALL_PREFIX: "/usr",

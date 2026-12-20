@@ -4,7 +4,9 @@
  *
  */
 
-#define __SSIZE_T__ int // For windows.h
+#if defined(_WIN32) && !defined(_WIN64)
+# define __SSIZE_T__ int // For windows.h
+#endif
 
 #include <wasmux-config.h>
 #include "memory_heap.h"

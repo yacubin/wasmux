@@ -18,7 +18,11 @@ typedef uint64_t du_int;
 
 typedef int ti_int __attribute__((mode(TI)));
 typedef unsigned tu_int __attribute__((mode(TI)));
+#if __LDBL_MANT_DIG__ == 113
+typedef long double fp_t; /* already IEEE binary128 (aarch64, wasm) */
+#else
 typedef __float128 fp_t;
+#endif
 
 int __letf2(fp_t a, fp_t b);
 int __getf2(fp_t a, fp_t b);
