@@ -15,7 +15,10 @@ struct obstack {
   int dummy;
 };
 
+int _obstack_begin(struct obstack* obstack, int size, int alignment, void* (*chunkfun)(long), void (*freefun)(void*));
+void _obstack_newchunk(struct obstack* obstack, int length);
 void _obstack_free(struct obstack* obstack, void* obj);
+void obstack_free(struct obstack* obstack, void* obj);
 
 #ifdef __cplusplus
 }
