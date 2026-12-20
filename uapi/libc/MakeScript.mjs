@@ -135,6 +135,7 @@ export default (mk) => {
     "syscalls/getegid.c",
     "syscalls/geteuid.c",
     "syscalls/getgid.c",
+    "syscalls/getpgid.c",
     "syscalls/getpid.c",
     "syscalls/getppid.c",
     "syscalls/gettid.c",

@@ -11,6 +11,7 @@
 #include <wasmux/posix_types.h>
 #include <wasmux/time.h>
 #include <sys/select.h> // for gnutls
+#include <endian.h>     // for git
 
 #ifdef __cplusplus
 extern "C" {

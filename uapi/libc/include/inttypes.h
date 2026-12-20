@@ -68,6 +68,13 @@ extern "C" {
 #define SCNu64 __PRI64_PREFIX "u"
 #define SCNx64 __PRI64_PREFIX "x"
 
+/* SCN of intmax_t and uintmax_t */
+#define SCNdMAX __PRI64_PREFIX "d"
+#define SCNiMAX __PRI64_PREFIX "i"
+#define SCNoMAX __PRI64_PREFIX "o"
+#define SCNuMAX __PRI64_PREFIX "u"
+#define SCNxMAX __PRI64_PREFIX "x"
+
 intmax_t strtoimax(const char* str, char** end, int base);
 uintmax_t strtoumax(const char* str, char** end, int base);
 

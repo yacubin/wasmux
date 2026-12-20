@@ -16,6 +16,9 @@ typedef uint32_t in_addr_t;
 #define INADDR_LOOPBACK 0x7f000001U
 #define INADDR_ANY      0x00000000U
 
+#define INET_ADDRSTRLEN  16
+#define INET6_ADDRSTRLEN 46
+
 enum {
   IPPROTO_IP = 0,
 #define IPPROTO_IP IPPROTO_IP

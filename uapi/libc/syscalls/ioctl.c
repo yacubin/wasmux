@@ -4,6 +4,7 @@
  *
  */
 
+#include <errno.h>
 #include <stdarg.h>
 #include <wasmux/export.h>
 #include <wasmux/syscalls.h>
