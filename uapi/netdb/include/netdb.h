@@ -52,6 +52,13 @@ struct hostent {
 
 extern int h_errno;
 
+/* Possible values of h_errno */
+#define HOST_NOT_FOUND 1
+#define TRY_AGAIN      2
+#define NO_RECOVERY    3
+#define NO_DATA        4
+#define NO_ADDRESS     NO_DATA
+
 struct servent* getservbyname(const char* name, const char* proto);
 struct hostent* gethostbyname(const char* name);
 
